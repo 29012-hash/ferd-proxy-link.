@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadContent</key>
+    <dict>
+        <key>URL</key>
+        <string>https://yourdomain.com/receive_udid.php</string>
+        <key>DeviceAttributes</key>
+        <array>
+            <string>UDID</string>
+            <string>IMEI</string>
+            <string>PRODUCT</string>
+            <string>VERSION</string>
+        </array>
+    </dict>
+    <key>PayloadOrganization</key>
+    <string>FERD PROXY SYSTEM</string>
+    <key>PayloadDisplayName</key>
+    <string>ຮັບ UDID ສຳລັບ FERD PROXY</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadUUID</key>
+    <string>585bbbd6-fc9d-4652-9635-2e515d452c3c</string> <key>PayloadIdentifier</key>
+    <string>com.ferd.profile.udid</string>
+    <key>PayloadType</key>
+    <string>Profile Service</string>
+</dict>
+</plist>
